@@ -1,0 +1,17 @@
+﻿<Window x:Class="RandomNumberGenerator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RandomNumberGenerator"
+        mc:Ignorable="d"
+        Title="Random Number Generator" Height="450" Width="800">
+    <Grid Margin="50">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Label Content="{Binding Number}" HorizontalAlignment="Center" FontSize="25"/>
+        <Button Grid.Row="2" Content="Generate" Command="{Binding GenerateCommand}"/>
+    </Grid>
+</Window>
